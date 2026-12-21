@@ -1,8 +1,7 @@
 # Transformation – picoCTF 2021
 
 **Category:** Reverse Engineering  
-**Difficulty:** Easy  
-**Author:** madStacks
+**Difficulty:** Easy
 
 ## Challenge Description
 
